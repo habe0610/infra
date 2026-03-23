@@ -81,6 +81,7 @@ resource "aws_db_instance" "infracost_rds_test" {
 
   publicly_accessible    = false
   skip_final_snapshot    = true
+  copy_tags_to_snapshot  = true
 
   backup_retention_period = 7
   monitoring_interval     = 60
